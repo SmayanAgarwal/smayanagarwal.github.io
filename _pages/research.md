@@ -14,6 +14,14 @@ author_profile: true
 I did my fourth year thesis with [Professor Aalok Thakkar](https://aalok-thakkar.github.io). Most of my research till now has been a part of that project. Broadly speaking, my research was on weighted automata and formal language theory. We focused on understanding representations of probability distributions over strings. This thesis won me the **Best Thesis** award in the department.
 
 
+### Operational Zippers: Compiling Ordered Datatypes with Contracts
+*Under review at Programming Language Design and Implementation (PLDI) 2027*
+
+This is my current work at [FP Launchpad](https://fplaunchpad.org). We built upon the work of McBride and Huet and wrote a compiler that takes a datatype as input and outputs a zipper and operations on the zipper, with some guarantees. Here are the [slides]({{ '/files/Datatypes In, Zippers Out Talk.pdf' | relative_url }}) for a talk I gave on this paper to a non-tCS audience.
+
+[arXiv link to paper.](https://arxiv.org/abs/2611.22572)
+
+
 ### Localising Stochasticity in Weighted Automata
 *Foundations of Software Technology and Theoretical Computer Science (FSTTCS) 2026*
 

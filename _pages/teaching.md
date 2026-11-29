@@ -17,6 +17,10 @@ author_profile: true
 - Course description: [link](https://aalok-thakkar.github.io/teaching/spring2026/toc/index.html)
 
 # Talks
+### Datatypes In, Zippers Out!
+- Gave a talk on compiling zippers from datatypes, based on my current work at FP Launchpad.
+- Talk slides: [PDF]({{ '/files/Datatypes In, Zippers Out Talk.pdf' | relative_url }})
+
 ### Weighted Automata
 - As a TA for Theory of Computation, I gave a lecture on weighted automata.
 - Lecture slides: [Keynote]({{ '/files/Weighted Automata Lecture.key' | relative_url }}) &middot; [PowerPoint]({{ '/files/Weighted Automata Lecture.pptx' | relative_url }})

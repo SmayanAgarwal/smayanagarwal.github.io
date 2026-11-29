@@ -51,7 +51,7 @@ I did my undergraduate degree in Computer Science and Mathematics at Ashoka Univ
 </style>
 
 <p align="center">
-  <a class="resume-btn" href="files/Smayan Agarwal Resume August 2026.pdf" download>
+  <a class="resume-btn" href="files/Smayan Agarwal Resume November 2026.pdf" download>
     Download Resume
   </a>
 </p>
