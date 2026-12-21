@@ -46,7 +46,7 @@ Broadly speaking, my research interests are in the application of automata theor
 </style>
 
 <p align="center">
-  <a class="resume-btn" href="files/Smayan Agarwal Resume November 2026.pdf" download>
+  <a class="resume-btn" href="files/Smayan Agarwal Resume December 2026.pdf" download>
     Download Resume
   </a>
 </p>
