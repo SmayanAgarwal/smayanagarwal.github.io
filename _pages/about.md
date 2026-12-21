@@ -7,14 +7,11 @@ redirect_from:
   - /about.html
 ---
 
-I am a post-baccalaureate fellow at [FP Launchpad](https://fplaunchpad.org/), a new Programming Languages lab at [IIT Madras](https://www.iitm.ac.in/). The lab is headed by [Professor KC Sivaramakrishnan](https://kcsrk.info/) with funding from [Jane Street](https://www.janestreet.com/). I have recently been working on bringing correctness through PL methods to social good projects like [CoRE Stack](https://core-stack.org/). I have also been part of a [research project on the zippers of data types](https://arxiv.org/abs/2611.22572) that has been submitted to PLDI 2027.
+I am a post-baccalaureate fellow at [FP Launchpad](https://fplaunchpad.org/), a new Programming Languages lab at [IIT Madras](https://www.iitm.ac.in/). The lab is headed by [Professor KC Sivaramakrishnan](https://kcsrk.info/) with funding from Jane Street. I have recently been working on applying PL methods to make social-good projects such as CoRE Stack more reliable. I have also been working on a [paper](https://arxiv.org/abs/2611.22572) on the zippers of data types that has been submitted to PLDI 2027.
 
-I did my undergraduate degree at Ashoka University in Computer Science and Mathematics. My thesis project under the advisorship of [Professor Aalok Thakkar](https://aalok-thakkar.github.io) was on weighted automata. This work resulted in papers at [FSTTCS 2026](https://arxiv.org/abs/2602.23805) and [DataMOD 2025](https://arxiv.org/abs/2610.04569).
+I did my undergraduate degree at Ashoka University in Computer Science and Mathematics. My thesis project under the advisorship of [Professor Aalok Thakkar](https://aalok-thakkar.github.io) was on weighted automata. This work resulted in papers at [FSTTCS 2026](https://arxiv.org/abs/2602.23805) and [DataMod 2025](https://arxiv.org/abs/2610.04569).
 
-**Research Interests:**
-1. Formal Verification
-2. Automata Theory
-3. Logic
+Broadly speaking, my research interests are in the application of automata theory, logic, and algebra to questions of programming languages and formal verification.
 
 
 <style>

@@ -17,6 +17,10 @@ author_profile: true
 - Course description: [link](https://aalok-thakkar.github.io/teaching/spring2026/toc/index.html)
 
 # Talks
+### Localising Stochasticity in Weighted Automata
+- Presented our paper at FSTTCS 2026.
+- Lecture slides: [PDF]({{ '/files/FSTTCS 2026 Talk Slides.pdf' | relative_url }}) &middot; [HTML]({{ '/files/FSTTCS 2026 Talk Slides.html' | relative_url }})
+
 ### Datatypes In, Zippers Out!
 - Gave a talk on compiling zippers from datatypes, based on my current work at FP Launchpad.
 - Talk slides: [PDF]({{ '/files/Datatypes In, Zippers Out Talk.pdf' | relative_url }})
