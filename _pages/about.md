@@ -9,7 +9,7 @@ redirect_from:
 
 I am a post-baccalaureate fellow at [FP Launchpad](https://fplaunchpad.org/), a new Programming Languages lab at [IIT Madras](https://www.iitm.ac.in/). The lab is headed by [Professor KC Sivaramakrishnan](https://kcsrk.info/) with funding from Jane Street. I have recently been working on applying PL methods to make social-good projects such as CoRE Stack more reliable. I have also been working on a [paper](https://arxiv.org/abs/2611.22572) on the zippers of data types that has been submitted to PLDI 2027.
 
-I did my undergraduate degree at Ashoka University in Computer Science and Mathematics. I did my undergraduate thesis on weighted automata under the advisorship of [Professor Aalok Thakkar](https://aalok-thakkar.github.io). This work resulted in papers at [FSTTCS 2026](https://arxiv.org/abs/2602.23805) and [DataMod 2025](https://arxiv.org/abs/2610.04569).
+I did my undergraduate degree in Computer Science and Mathematics at Ashoka University. My thesis on weighted automata, advised by [Professor Aalok Thakkar](https://aalok-thakkar.github.io), won the department's Best Thesis award and led to papers at [FSTTCS 2026](https://arxiv.org/abs/2602.23805) and [DataMod 2025](https://arxiv.org/abs/2610.04569).
 
 Broadly speaking, my research interests are in the application of automata theory, logic, and algebra to questions of programming languages and formal verification.
 

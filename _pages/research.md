@@ -11,8 +11,6 @@ author_profile: true
   .archive p { margin-bottom: 0.3em; }
 </style>
 
-I did my fourth year thesis with [Professor Aalok Thakkar](https://aalok-thakkar.github.io). Most of my research till now has been a part of that project. Broadly speaking, my research was on weighted automata and formal language theory. We focused on understanding representations of probability distributions over strings. This thesis won me the **Best Thesis** award in the department.
-
 
 ### Operational Zippers: Compiling Ordered Datatypes with Contracts
 *Under review at Programming Language Design and Implementation (PLDI) 2027*
