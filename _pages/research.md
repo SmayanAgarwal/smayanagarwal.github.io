@@ -25,9 +25,7 @@ This is my current work at [FP Launchpad](https://fplaunchpad.org). We built upo
 ### Localising Stochasticity in Weighted Automata
 *Foundations of Software Technology and Theoretical Computer Science (FSTTCS) 2026*
 
-This [paper](https://arxiv.org/abs/2602.23805) is the result of my undergraduate thesis, *Probability Distributions over Strings* ([full thesis report]({{ '/files/Smayan Agarwal Thesis Report.pdf' | relative_url }})). My [thesis defence presentation]({{ '/files/Smayan Agarwal Thesis Presentation.key' | relative_url }}) was intended for an audience that does not specialise in theoretical CS.
-
-For people unfamiliar with weighted automata, these are the [slides]({{ '/files/Weighted Automata Lecture.pptx' | relative_url }}) for a lecture I gave on them. For a more authoritative resource, consider these [lecture notes]({{ '/files/Weighted Automata Lecture Notes.pdf' | relative_url }}).
+This [paper](https://arxiv.org/abs/2602.23805) is the result of my undergraduate thesis, *Probability Distributions over Strings* ([full thesis report]({{ '/files/Smayan Agarwal Thesis Report.pdf' | relative_url }})). For a more accessible introduction, please consider the [slide deck]({{ '/files/FSTTCS 2026 Talk Slides.pdf' | relative_url }}) I presented at FSTTCS.
 
 [arXiv link to paper.](https://arxiv.org/abs/2602.23805)
 
