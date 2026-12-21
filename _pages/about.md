@@ -7,14 +7,12 @@ redirect_from:
   - /about.html
 ---
 
-Currently, I am a research engineer at the [FP Launchpad](https://fplaunchpad.org/) team at [IIT Madras](https://www.iitm.ac.in/). FP Launchpad is a new centre funded by [Jane Street](https://www.janestreet.com/) focused on improving OCaml, under [Professor KC Sivaramakrishnan](https://kcsrk.info/).
+I am a post-baccalaureate fellow at [FP Launchpad](https://fplaunchpad.org/), a new Programming Languages lab at [IIT Madras](https://www.iitm.ac.in/). The lab is headed by [Professor KC Sivaramakrishnan](https://kcsrk.info/) with funding from [Jane Street](https://www.janestreet.com/). I have recently been working on bringing correctness through PL methods to social good projects like [CoRE Stack](https://core-stack.org/). I have also been part of a [research project on the zippers of data types](https://arxiv.org/abs/2611.22572) that has been submitted to PLDI 2027.
 
-I did my undergraduate degree in Computer Science and Mathematics at Ashoka University. I did my undergraduate thesis on weighted automata and formal language theory under [Professor Aalok Thakkar](https://aalok-thakkar.github.io).
-
-*My thesis work led to the paper* [Localising Stochasticity in Weighted Automata](https://arxiv.org/abs/2602.23805) *which has been accepted at [FSTTCS 2026](https://www.fsttcs.org.in/2026/#about). See y'all in Delhi in December!*
+I did my undergraduate degree at Ashoka University in Computer Science and Mathematics. My thesis project under the advisorship of [Professor Aalok Thakkar](https://aalok-thakkar.github.io) was on weighted automata. This work resulted in papers at [FSTTCS 2026](https://arxiv.org/abs/2602.23805) and [DataMOD 2025](https://arxiv.org/abs/2610.04569).
 
 **Research Interests:**
-1. Programming Languages
+1. Formal Verification
 2. Automata Theory
 3. Logic
 
